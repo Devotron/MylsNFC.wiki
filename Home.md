@@ -1,10 +1,23 @@
 # Wiki du projet MylsNFC
 
 ## Archi :  
-- Application Web,
-- Application Android,
-- API REST,
-- BDD : FireBase.
+* Application Web,
+* Application Android,
+* API REST,
+* BDD : FireBase.
+
+
+***
+
+* **Application Web :**
+
+Pour ce lot du projet, nous avons décider de le développer avec Angular 5.
+Angular est un framework pour le développement d'application web.  
+Au niveau de l'interface utilisateur, la librairie graphique [Clarity](https://vmware.github.io/clarity/) est utilisée.
+
+* **API REST :**
+
+Une API REST développée en JEE avec le framework JERSEY.
 
 ## Cas d'utilisation :  
 
